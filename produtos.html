@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empresa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imagens/logo_coracao_cacau.jpg" type="image/png">
+    <script src="script.js"></script>
+</head>
+<body onload="preencher()">
+
+<header>
+    <!--Menu de navegação-->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="novidades.html">Novidades</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+<div class="titulo">
+    <h1>Trufas Artesanais</h1>
+</div>
+
+<div class="container-principal"></div>
+
+<div id="container-produtos"></div>
+
+<div class="container-orcamento">
+        <h2>Simule o seu pedido</h2>
+
+        <div>
+            <label for="i_data_simulacao">Data:</label>
+            <input type="date" id="i_data_simulacao">
+        </div>
+
+
+        <div>
+            <label for="i_trufa">Selecione o produto desejado:</label>
+            <select id="i_trufa" name="trufa"> 
+                <option value="-">-</option>
+                <option value="trufa_brigadeiro">Trufa de Brigadeiro</option>
+                <option value="trufa_coco">Trufa de Coco</option>
+                <option value="trufa_maracuja">Trufa de Maracujá</option>
+                <option value="trufa_ninho">Trufa de Ninho</option>
+                <option value="trufa_morango">Trufa de Morango</option>
+                <option value="trufa_bombom_de_uva">Trufa de Bombom de Uva</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="i_quantidade">Quantidade:</label>
+            <input type="number" id="i_quantidade" min="0">
+        </div>
+
+        <button onclick="calcularOrcamento()">Simular</button>
+        <p id="resultado"></p>
+    </div>
+
+<!--Rodapé-->
+<footer>
+    <p>Copyright &copy; 2026 Coração de Cacau - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
